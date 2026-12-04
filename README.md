@@ -23,8 +23,8 @@ computer:
 
 **Windows**
 1. Run `Ellis-Setup-<version>.exe`. No administrator password is needed.
-2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. (This goes away once our
-   Windows signing certificate is issued.)
+2. The installer is signed: Windows shows **Jacob McCoy** as the verified publisher. If Windows still shows
+   "Windows protected your PC", click **More info**, check that name, then **Run anyway**.
 3. Ellis lives in the tray by the clock: right-click its icon for **Open Ellis** or **Quit**.
 
 **Mac**
